@@ -482,3 +482,6 @@ $RECYCLE.BIN/
 *.swp
 API/appsettings.json
 API/rectivities.db
+API/rectivities.db-shm
+.gitignore
+API/rectivities.db-wal
